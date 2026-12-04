@@ -57,7 +57,7 @@ class KotlinBasicsTest {
     @Test
     fun `secondMax - 常规取第二`() {
         assertEquals(5, listOf(5, 1, 9, 3).secondMax())
-        assertEquals(9, listOf(1, 9).secondMax())
+        assertEquals(1, listOf(1, 9).secondMax())
     }
 
     @Test
